@@ -1,8 +1,0 @@
-.ipynb_checkpoints/
-__pycache__/
-.DS_Store
-
-# Files created by the file I/O notebooks
-myfile.txt
-my_new_file.txt
-newfilecreated.txt
